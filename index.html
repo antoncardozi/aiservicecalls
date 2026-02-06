@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Service Calls — Never Miss a Service Call Again</title>
+  <meta name="description" content="AI-powered call answering for plumbers, HVAC techs, electricians, and contractors. Pay only for qualified calls. Self-serve setup in minutes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="bg-grid"></div>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <!-- Nav -->
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="/" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            <path class="ai-pulse" d="M14.5 2a7.5 7.5 0 0 1 7.5 7.5" stroke-linecap="round"/>
+            <path class="ai-pulse" d="M14.5 6a3.5 3.5 0 0 1 3.5 3.5" stroke-linecap="round" style="animation-delay: 0.2s"/>
+          </svg>
+        </div>
+        <span class="logo-text">AI Service Calls</span>
+      </a>
+      <div class="nav-links">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#get-started" class="btn btn-primary btn-sm">Start Free →</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-badges">
+        <div class="hero-badge tech-badge">
+          <span class="badge-icon">🧠</span>
+          <span>Powered by Next-Gen Voice AI</span>
+        </div>
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Pay Only For Qualified Calls — Start Free</span>
+        </div>
+      </div>
+      <h1>
+        <span class="hero-line">Never Miss a</span>
+        <span class="hero-line gradient-text">Service Call</span>
+        <span class="hero-line">Again</span>
+      </h1>
+      <p class="hero-subtitle">State-of-the-art voice AI answers your calls, qualifies leads, and books appointments 24/7. Not the clunky bots of the past — this is the future of call handling. You only pay for qualified calls.</p>
+      
+      <div class="hero-value-props">
+        <div class="value-prop">
+          <div class="value-icon">💰</div>
+          <div class="value-text">
+            <strong>$0 upfront</strong>
+            <span>Start completely free</span>
+          </div>
+        </div>
+        <div class="value-prop">
+          <div class="value-icon">📅</div>
+          <div class="value-text">
+            <strong>$4 per qualified call</strong>
+            <span>Only pay for results</span>
+          </div>
+        </div>
+        <div class="value-prop">
+          <div class="value-icon">⚡</div>
+          <div class="value-text">
+            <strong>Live in 10 min</strong>
+            <span>No contracts ever</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-cta">
+        <a href="#get-started" class="btn btn-primary btn-lg btn-glow">
+          <span>Start Free — No Credit Card</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-arrow">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    
+    <!-- Floating stats -->
+    <div class="floating-stats">
+      <div class="floating-stat stat-left">
+        <div class="stat-value">90%</div>
+        <div class="stat-label">of callers hang up<br>instead of leaving voicemail</div>
+      </div>
+      <div class="floating-stat stat-right">
+        <div class="stat-value">$500+</div>
+        <div class="stat-label">average job value<br>from one missed call</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outcome Pricing Banner -->
+  <section class="outcome-banner">
+    <div class="container">
+      <div class="outcome-content">
+        <div class="outcome-badge">OUR PROMISE</div>
+        <h2>You Only Pay For Qualified Calls</h2>
+        <p>Traditional answering services charge $300-800/month whether you get calls or not. We charge <strong>$4 per qualified call</strong>. No bookings? No charge. It's that simple.</p>
+        <div class="outcome-comparison">
+          <div class="comparison-item comparison-them">
+            <div class="comparison-header">❌ Traditional Services</div>
+            <div class="comparison-price">$449<span>/mo flat</span></div>
+            <ul>
+              <li>Pay even when calls are slow</li>
+              <li>Just takes messages</li>
+              <li>Can't book appointments</li>
+            </ul>
+          </div>
+          <div class="comparison-vs">VS</div>
+          <div class="comparison-item comparison-us">
+            <div class="comparison-header">✓ AI Service Calls</div>
+            <div class="comparison-price">$4<span>/qualified call</span></div>
+            <ul>
+              <li>Pay only for results</li>
+              <li>Qualifies + books appointments</li>
+              <li>Start free, cancel anytime</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pain Section -->
+  <section class="pain">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">THE PROBLEM</div>
+        <h2>Every Missed Call is a<br><span class="gradient-text">Job Walking Away</span></h2>
+      </div>
+      <div class="pain-grid">
+        <div class="pain-card">
+          <div class="pain-icon-wrap">
+            <div class="pain-icon">🔧</div>
+          </div>
+          <h3>Hands Full, Phone Ringing</h3>
+          <p>You're elbow-deep in a water heater swap. Phone rings. By the time you can answer, they've already called your competitor.</p>
+        </div>
+        <div class="pain-card">
+          <div class="pain-icon-wrap">
+            <div class="pain-icon">🌙</div>
+          </div>
+          <h3>After-Hours = Lost Money</h3>
+          <p>Emergency calls at 8 PM are the most profitable jobs. But you can't be on call 24/7 — and voicemail doesn't cut it.</p>
+        </div>
+        <div class="pain-card">
+          <div class="pain-icon-wrap">
+            <div class="pain-icon">📱</div>
+          </div>
+          <h3>Voicemail is Dead</h3>
+          <p>People don't leave messages. They hang up and call the next contractor on Google. Every ring is money walking out the door.</p>
+        </div>
+        <div class="pain-card">
+          <div class="pain-icon-wrap">
+            <div class="pain-icon">💸</div>
+          </div>
+          <h3>Answering Services Overcharge</h3>
+          <p>Ruby, Smith.ai — $300-800/month to take messages. They can't book jobs. You're paying for a glorified voicemail.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solution Section -->
+  <section class="solution">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge light">THE SOLUTION</div>
+        <h2>Next-Generation AI That<br><span class="gradient-text-light">Actually Books Jobs</span></h2>
+        <p class="section-subtitle">Forget the robotic phone trees of the past. Our AI uses the latest breakthroughs in voice technology — sub-500ms response times, natural conversation flow, and real understanding. It doesn't just take messages. It books appointments.</p>
+      </div>
+      
+      <div class="solution-flow">
+        <div class="flow-line"></div>
+        <div class="solution-step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Caller Dials Your Number</h3>
+            <p>You set up call forwarding for overflow or after-hours. Takes 2 minutes to configure.</p>
+          </div>
+          <div class="step-visual">
+            <div class="phone-ring">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="solution-step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>AI Answers Instantly</h3>
+            <p>Natural-sounding AI picks up in under 500ms. Greets them by your business name.</p>
+          </div>
+          <div class="step-visual">
+            <div class="ai-wave">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+        <div class="solution-step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Qualifies the Lead</h3>
+            <p>Captures name, address, service needed, urgency level. Filters out spam and wrong numbers.</p>
+          </div>
+          <div class="step-visual">
+            <div class="checklist">
+              <div class="check-item">✓ Name</div>
+              <div class="check-item">✓ Address</div>
+              <div class="check-item">✓ Service</div>
+            </div>
+          </div>
+        </div>
+        <div class="solution-step">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Books the Appointment</h3>
+            <p>Schedules directly on your calendar or confirms a callback time that works for them.</p>
+          </div>
+          <div class="step-visual">
+            <div class="calendar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2"/>
+                <path d="M16 2v4M8 2v4M3 10h18"/>
+                <path d="M9 16l2 2 4-4" stroke="#10b981"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="solution-step">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <h3>You Get Notified Instantly</h3>
+            <p>Text + email with all details: name, number, address, service needed, full transcript.</p>
+          </div>
+          <div class="step-visual">
+            <div class="notification">
+              <div class="notif-header">🔔 New Booking</div>
+              <div class="notif-body">Water heater install...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">GET STARTED</div>
+        <h2>Live in <span class="gradient-text">10 Minutes</span></h2>
+      </div>
+      <div class="steps-grid">
+        <div class="setup-step">
+          <div class="setup-icon">
+            <span class="setup-number">1</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/>
+            </svg>
+          </div>
+          <h3>Tell Us About Your Business</h3>
+          <p>Trade, service area, hours, services you offer. Quick 2-minute form.</p>
+        </div>
+        <div class="setup-step">
+          <div class="setup-icon">
+            <span class="setup-number">2</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72"/>
+              <path d="M15 7l5 5-5 5"/>
+            </svg>
+          </div>
+          <h3>Set Up Call Forwarding</h3>
+          <p>Forward calls when busy or after-hours. Works with any phone system.</p>
+        </div>
+        <div class="setup-step">
+          <div class="setup-icon">
+            <span class="setup-number">3</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <path d="M22 4L12 14.01l-3-3"/>
+            </svg>
+          </div>
+          <h3>Start Capturing Leads</h3>
+          <p>AI answers, qualifies, captures. You get notified. Zero calls missed.</p>
+        </div>
+      </div>
+      <div class="start-free-banner">
+        <div class="free-icon">🎉</div>
+        <div class="free-text">
+          <strong>Start completely free</strong>
+          <span>$50 credit on signup — your first 12+ qualified calls are on us</span>
+        </div>
+        <a href="#get-started" class="btn btn-primary">Start Free →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">SIMPLE PRICING</div>
+        <h2>Pay Per Qualified Call.<br><span class="gradient-text">Not Per Month.</span></h2>
+        <p class="section-subtitle">No subscriptions. No minimums. No contracts. You only pay for qualified calls (60+ seconds with real lead info).</p>
+      </div>
+      
+      <div class="pricing-card">
+        <div class="pricing-card-header">
+          <div class="price-tag">
+            <span class="price-currency">$</span>
+            <span class="price-amount">4</span>
+            <span class="price-unit">per qualified<br>call</span>
+          </div>
+          <div class="outcome-badge-small">OUTCOME-BASED</div>
+        </div>
+        
+        <div class="pricing-calculator">
+          <div class="calc-header">
+            <span class="calc-icon">🧮</span>
+            <span>See your monthly cost</span>
+          </div>
+          <div class="calculator-input">
+            <label for="call-volume">How many calls do you miss per week?</label>
+            <div class="slider-container">
+              <input type="range" id="call-volume" min="0" max="100" value="0">
+              <div class="slider-value" id="slider-bubble">25</div>
+            </div>
+          </div>
+          
+          <div class="calculator-results">
+            <div class="result-box result-you">
+              <div class="result-label">Your Cost</div>
+              <div class="result-value">$<span id="monthly-cost">400</span><span class="result-period">/mo</span></div>
+              <div class="result-note">~<span id="qualified-calls">100</span> qualified calls</div>
+            </div>
+            <div class="result-box result-roi">
+              <div class="result-label">If Just 1 Books a $500 Job...</div>
+              <div class="result-value roi-positive">+$<span id="roi-value">100</span></div>
+              <div class="result-note">You're already profitable</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pricing-features">
+          <div class="feature-col">
+            <div class="feature-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>AI answers in your business name</span>
+            </div>
+            <div class="feature-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Qualifies and captures lead info</span>
+            </div>
+            <div class="feature-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Books appointments on your calendar</span>
+            </div>
+            <div class="feature-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Instant text + email notifications</span>
+            </div>
+          </div>
+          <div class="feature-col">
+            <div class="feature-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Full call transcript</span>
+            </div>
+            <div class="feature-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Works 24/7/365</span>
+            </div>
+            <div class="feature-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>No setup fee — start free</span>
+            </div>
+            <div class="feature-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Cancel anytime, no contracts</span>
+            </div>
+          </div>
+        </div>
+
+        <a href="#get-started" class="btn btn-primary btn-lg btn-full btn-glow">
+          Start Free — $50 Credit Included →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="why-us">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">WHY AI SERVICE CALLS</div>
+        <h2>Built for Busy Contractors</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">🚀</div>
+          <h3>Launch in Minutes</h3>
+          <p>Fill out a 2-minute form, set up call forwarding, done. No technical setup, no integrations to configure, no training required.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🔧</div>
+          <h3>Zero Maintenance</h3>
+          <p>We handle everything. Updates, improvements, monitoring — all automatic. You focus on jobs, we handle calls.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">💸</div>
+          <h3>Only Pay for Results</h3>
+          <p>$4 per qualified call. No monthly minimums, no contracts, no surprise fees. Slow month? Pay less.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🧠</div>
+          <h3>State-of-the-Art AI</h3>
+          <p>Built on 2024's latest voice AI breakthroughs. Sub-500ms responses, natural conversation, real understanding. Light-years ahead of old phone bots.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">FAQ</div>
+        <h2>Questions & Answers</h2>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>Does it sound like a robot?</h3>
+          <p>No — our AI uses natural-sounding voices with sub-500ms response time. Callers rarely notice they're talking to AI.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What counts as a "qualified call"?</h3>
+          <p>A call 60+ seconds where the AI captures real lead info. Spam, wrong numbers, and hang-ups don't count — you're only charged for real leads.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How does billing work?</h3>
+          <p>Prepaid wallet via Stripe. Start with $50 free credit. Add more anytime. You only get charged for qualified calls.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can it handle my specific trade?</h3>
+          <p>Yes. We configure the AI with your services, service area, and hours. HVAC, plumbing, electrical, roofing, and more.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What if the caller asks something complex?</h3>
+          <p>The AI captures their question, lets them know you'll follow up, and sends you full details immediately. No caller left hanging.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How fast can I be set up?</h3>
+          <p>10 minutes. Fill out the form, set up call forwarding, done. We handle the rest.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="get-started" class="cta">
+    <div class="container">
+      <div class="cta-content">
+        <div class="cta-header">
+          <h2>Stop Losing Jobs to Voicemail</h2>
+          <p>Every missed call is money walking to your competition. Start capturing those jobs today — completely free.</p>
+        </div>
+        
+        <form class="signup-form" action="#" method="POST">
+          <div class="form-header">
+            <div class="form-badge">🎉 START FREE — $50 CREDIT INCLUDED</div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Smith" required>
+            </div>
+            <div class="form-group">
+              <label for="business">Business Name</label>
+              <input type="text" id="business" name="business" placeholder="Smith Plumbing" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="john@smithplumbing.com" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="trade">Your Trade</label>
+              <select id="trade" name="trade" required>
+                <option value="">Select your trade...</option>
+                <option value="hvac">HVAC</option>
+                <option value="plumbing">Plumbing</option>
+                <option value="electrical">Electrical</option>
+                <option value="roofing">Roofing</option>
+                <option value="general">General Contractor</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="location">Service Area</label>
+              <input type="text" id="location" name="location" placeholder="Austin, TX" required>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-full btn-glow">
+            Start Free — No Credit Card Required →
+          </button>
+          <p class="form-note">You'll get your forwarding number instantly. Add it to your CRM and start capturing calls.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72"/>
+              </svg>
+            </div>
+            <span class="logo-text">AI Service Calls</span>
+          </div>
+          <p>AI-powered call answering for home services. Pay only for qualified calls.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#how-it-works">How It Works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a href="mailto:hello@aiservicecalls.com">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AI Service Calls. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
